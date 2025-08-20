@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>法的性別変更者×身体的特徴：判例・実務ダッシュボード（軸別詳細分析版・デスクトップ）</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            line-height: 1.6;
+            background: #f8fafc;
+        }
+        
+        /* INTENT: 価値中立的な単色グラデーション採用 */
+        .intensity-very-high { background: linear-gradient(135deg, #1e40af, #3b82f6); color: white; }
+        .intensity-high { background: linear-gradient(135deg, #3b82f6, #60a5fa); color: white; }
+        .intensity-medium { background: linear-gradient(135deg, #60a5fa, #93c5fd); color: #1e40af; }
+        .intensity-low { background: linear-gradient(135deg, #93c5fd, #dbeafe); color: #1e40af; }
+        .intensity-very-low { background: linear-gradient(135deg, #dbeafe, #f1f5f9); color: #1e40af; }
+        
+        .case-section {
+            margin-bottom: 3rem;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        
+        .evaluation-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .evaluation-table th,
+        .evaluation-table td {
+            padding: 12px;
+            border: 1px solid #e5e7eb;
+            text-align: center;
+        }
+        
+        .evaluation-table th {
+            background: #f9fafb;
+            font-weight: 600;
+        }
+        
+        .score-cell {
+            font-weight: 600;
+            border-radius: 4px;
+        }
+        
+        .axis-detail {
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: #f8fafc;
+            border-left: 4px solid #3b82f6;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .summary-box {
+            background: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+            border: 2px solid #0ea5e9;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .page-break {
+            margin: 2rem 0;
+            border-top: 3px solid #e5e7eb;
+        }
+        
+        .disclaimer {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 0 8px 8px 0;
+            font-size: 0.9rem;
+        }
+        
+         {
+            body { background: white; }
+            .case-section { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- メインヘッダー -->
+    <header class="bg-white shadow-lg border-b-4 border-blue-500">
+        <div class="container mx-auto px-6 py-8">
+            <h1 class="text-4xl font-bold text-gray-800 mb-2">
+                <i class="fas fa-balance-scale text-blue-500 mr-4"></i>
+                法的性別変更者×身体的特徴：判例・実務ダッシュボード
+            </h1>
+            <p class="text-xl text-gray-600">軸別詳細分析版 - 建設的議論促進のための客観的分析資料</p>
+            <div class="mt-4 text-sm text-gray-500">
+                更新日：2024年1月 | バージョン：2.1 | 評価方法：6軸×3視点システム
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-8">
+        
+        <!-- 重要な注意書き -->
+        <div class="disclaimer">
+            <i class="fas fa-exclamation-triangle text-yellow-600 mr-2"></i>
+            <strong>重要：</strong>本資料の色分けは「重視度・強度」のみを表し、価値判断（良し悪し）は一切表しません。各評価は分析者の解釈を含むため、他の見解も存在し得ます。
+        </div>
+
+        <!-- エグゼクティブサマリー -->
+        <section class="case-section">
+            <div class="p-8">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">
+                    <i class="fas fa-chart-line text-blue-500 mr-3"></i>
+                    エグゼクティブサマリー
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-blue-50 p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold text-blue-800 mb-4">主要結論</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• 日本：特例法生殖腺要件違憲確定、個別評価原則確立</li>
+                            <li>• 判断基準の二極化：法的性別尊重 vs 身体的特徴考慮</li>
+                            <li>• 抽象的危惧から具体的リスク評価への転換</li>
+                            <li>• 代替措置の実現可能性向上による配慮要請強化</li>
+                            <li>• 国際的整合性：比例原則重視の標準との合致</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-green-50 p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold text-green-800 mb-4">6軸評価システム</h3>
+                        <div class="space-y-2 text-sm">
+                            <div>1. <strong>法的性別尊重度</strong>：法的性別変更の効力重視</div>
+                            <div>2. <strong>身体的特徴依存度</strong>：解剖学的要素への依存</div>
+                            <div>3. <strong>個別評価充実度</strong>：具体的状況考慮の程度</div>
+                            <div>4. <strong>配慮措置要求度</strong>：代替手段検討の要請</div>
+                            <div>5. <strong>代替措置実現可能性</strong>：実装の現実性</div>
+                            <div>6. <strong>リスク認定範囲</strong>：想定リスクの広がり</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 判例1: 経産省トイレ事件 -->
+        <section class="case-section">
+            <div class="p-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-blue-300 pb-2">
+                    <i class="fas fa-gavel text-blue-600 mr-3"></i>
+                    経産省トイレ事件（最高裁三小・令和5年7月11日）
+                </h2>
+                
+                <!-- ページ1：基本情報と評価表 -->
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-gray-700">事案概要</h3>
+                        <div class="bg-gray-50 p-4 rounded-lg mb-4">
+                            <p class="mb-2"><strong>当事者：</strong>性同一性障害の経産省職員（戸籍上男性→女性として生活）</p>
+                            <p class="mb-2"><strong>争点：</strong>女性トイレ使用制限（同一フロア使用禁止）の適法性</p>
+                            <p class="mb-2"><strong>結論：</strong>人事院判定は裁量逸脱で違法</p>
+                            <p><strong>重要性：</strong>職場配慮義務の具体的基準確立</p>
+                        </div>
+                        
+                        <h4 class="font-semibold mb-2 text-gray-700">参考資料：</h4>
+                        <ul class="text-sm space-y-1">
+                            <li>• 最高裁判所裁判例情報：<a href="https://www.courts.go.jp/" class="text-blue-600 hover:underline">courts.go.jp</a></li>
+                            <li>• 事件番号：令和4年(行ツ)第240号</li>
+                            <li>• 掲載：判例時報第2584号</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-gray-700">6軸×3視点評価（0-100点）</h3>
+                        <table class="evaluation-table w-full text-sm">
+                            <thead>
+                                <tr>
+                                    <th class="text-left">評価軸</th>
+                                    <th>当事者権利</th>
+                                    <th>安全管理</th>
+                                    <th>実務実現</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="text-left font-medium">法的性別尊重度：高（4/5）</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">身体的特徴依存度：低（2/5）</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell intensity-medium">60</td>
+                                    <td class="score-cell intensity-medium">75</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">個別評価充実度：非常に高（5/5）</td>
+                                    <td class="score-cell intensity-very-high">95</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">配慮措置要求度：高（4/5）</td>
+                                    <td class="score-cell intensity-very-high">90</td>
+                                    <td class="score-cell intensity-medium">65</td>
+                                    <td class="score-cell intensity-medium">75</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">代替措置実現可能性：高（4/5）</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell i，ntensity-high">85</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">リスク認定範囲：狭域（2/5）</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="page-break"></div>
+
+                <!-- ページ2：軸別詳細分析 -->
+                <h3 class="text-xl font-semibold mb-6 text-gray-700">軸別詳細分析</h3>
+                
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">1. 法的性別尊重度：高（4/5）</h4>
+                    <p>最高裁は戸籍上の性別変更を前提とした女性としての社会生活実態を重視し、10年以上の職場での女性としての処遇継続を重要な判断要素とした。法的性別変更の効力が職場配慮の基礎となることを明確に示したが、絶対視はせず他の要因との比較衡量も求めている。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">2. 身体的特徴依存度：低（2/5）</h4>
+                    <p>判決は外性器の状況について具体的言及を避け、むしろ社会生活上の性別実態を重視した。身体的特徴は考慮要素として完全に排除されてはいないが、決定的要因とはされず、個別的な配慮検討の一要素に留まった。職場環境での具体的支障の有無が重要視される構造。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">3. 個別評価充実度：非常に高（5/5）</h4>
+                    <p>10年以上の職場生活実態、専門医による継続的診断、実際のトラブル発生状況、職場環境の具体的状況等を詳細に検討。抽象的な「女性職員の懸念」を退け、具体的事実に基づく判断を徹底。当事者の個別状況と職場環境の双方を綿密に分析した模範的個別評価。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">4. 配慮措置要求度：高（4/5）</h4>
+                    <p>使用可能トイレを2階上下に限定する措置について、より制限的でない代替手段の検討不足を指摘。職場での合理的配慮提供義務を重視し、当事者の尊厳と他の職員への配慮の両立を求めた。ただし、無制限の配慮義務までは要求していない。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">5. 代替措置実現可能性：高（4/5）</h4>
+                    <p>オフィス環境での多様な配慮手段（使用時間帯調整、表示改良、個室確保等）の技術的・経済的実現可能性が高いことを前提とした判断。職場という管理された環境での柔軟な運用可能性を積極評価。具体的代替案の検討が現実的に可能な分野として位置づけ。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">6. リスク認定範囲：狭域（2/5）</h4>
+                    <p>想定リスクを特定の職員間関係や限定的な職場環境に収束させ、社会全体への波及や抽象的危険は考慮対象外とした。実際に10年間トラブルが発生していない事実を重視し、具体的根拠のない懸念は法的保護に値しないとする限定的リスク認定。</p>
+                </div>
+
+                <div class="summary-box">
+                    <h4 class="font-semibold text-blue-800 mb-3">
+                        <i class="fas fa-lightbulb text-yellow-500 mr-2"></i>
+                        総評
+                    </h4>
+                    <p class="text-gray-700 leading-relaxed">
+                        本判決は職場配慮の新たな法的標準を確立した。個別評価の徹底、具体的事実重視、代替措置検討義務の明確化により、抽象的危惧に基づく画一的制限を排除。当事者の尊厳保護と職場秩序維持の実質的両立を目指す実務指針を提供。今後の職場環境整備に大きな影響を与える先例的意義を持つ。ただし、すべての職場環境に一律適用可能かは更なる事例蓄積が必要。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 判例2: 特例法違憲決定 -->
+        <section class="case-section">
+            <div class="p-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-blue-300 pb-2">
+                    <i class="fas fa-gavel text-blue-600 mr-3"></i>
+                    特例法違憲決定（最高裁大法廷・令和5年10月25日）
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-gray-700">事案概要</h3>
+                        <div class="bg-gray-50 p-4 rounded-lg mb-4">
+                            <p class="mb-2"><strong>争点：</strong>性同一性障害特例法の生殖腺除去要件・外観要件の憲法適合性</p>
+                            <p class="mb-2"><strong>結論：</strong>生殖腺要件は違憲無効、外観要件は差戻し</p>
+                            <p class="mb-2"><strong>理由：</strong>不可逆的侵襲医療の強制は人格権の核心を侵害</p>
+                            <p><strong>意義：</strong>性別変更制度の根本的見直しを要請</p>
+                        </div>
+                        
+                        <h4 class="font-semibold mb-2 text-gray-700">参考資料：</h4>
+                        <ul class="text-sm space-y-1">
+                            <li>• 最高裁判所裁判例情報：<a href="https://www.courts.go.jp/" class="text-blue-600 hover:underline">courts.go.jp</a></li>
+                            <li>• 事件番号：令和3年(行ツ)第124号</li>
+                            <li>• 掲載：民集第77巻8号</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-gray-700">6軸×3視点評価（0-100点）</h3>
+                        <table class="evaluation-table w-full text-sm">
+                            <thead>
+                                <tr>
+                                    <th class="text-left">評価軸</th>
+                                    <th>当事者権利</th>
+                                    <th>安全管理</th>
+                                    <th>実務実現</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="text-left font-medium">法的性別尊重度：非常に高（5/5）</td>
+                                    <td class="score-cell intensity-very-high">95</td>
+                                    <td class="score-cell intensity-medium">60</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">身体的特徴依存度：中（3/5）</td>
+                                    <td class="score-cell intensity-medium">65</td>
+                                    <td class="score-cell intensity-high">75</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">個別評価充実度：高（4/5）</td>
+                                    <td class="score-cell intensity-high">90</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                    <td class="score-cell intensity-medium">75</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">配慮措置要求度：中（3/5）</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell intensity-medium">65</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">代替措置実現可能性：中（3/5）</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                    <td class="score-cell intensity-medium">65</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">リスク認定範囲：広域（4/5）</td>
+                                    <td class="score-cell intensity-medium">60</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="page-break"></div>
+
+                <h3 class="text-xl font-semibold mb-6 text-gray-700">軸別詳細分析</h3>
+                
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">1. 法的性別尊重度：非常に高（5/5）</h4>
+                    <p>法的性別変更の権利を「人格権の重要な一内容」として憲法上保護される基本的人権に位置づけ。性自認と法的性別の一致を人格的生存に不可欠として最高度の保護を付与。生殖腺要件廃止により、身体的制約を課さない法的性別変更への道を開いた画期的判断。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">2. 身体的特徴依存度：中（3/5）</h4>
+                    <p>生殖腺要件は違憲としつつも外観要件については判断を留保し、身体的特徴への一定の考慮余地を残存させた。完全な身体的特徴軽視ではなく、要件の合理性と比例性の個別検討を求める中間的立場。外観要件の差戻しにより身体的要素の位置づけは今後の課題として残存。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">3. 個別評価充実度：高（4/5）</h4>
+                    <p>医学的知見の進展、社会情勢の変化、当事者の人権意識向上等を総合的に検討し、制度創設時と現在の状況変化を詳細分析。不可逆的医療介入の身体的・精神的負担を具体的に評価。ただし、外観要件については個別検討を下級審に委ねた点で完全ではない。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">4. 配慮措置要求度：中（3/5）</h4>
+                    <p>生殖腺要件の代替手段として、より制限的でない他の要件での性別変更制度設計可能性を示唆。立法府に対する制度見直し要請は含むが、具体的代替案の詳細検討や実装義務までは明示していない。制度改革の方向性提示に留まる。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">5. 代替措置実現可能性：中（3/5）</h4>
+                    <p>法制度レベルでの変更であり、技術的実装は比較的容易だが、社会的合意形成や他の法制度との整合性確保等の課題が存在。立法的解決を要する制度改革の性質上、実現には時間と政治的コストを要する。外観要件の扱いによって実現範囲が大きく左右される状況。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">6. リスク認定範囲：広域（4/5）</h4>
+                    <p>法的性別変更制度全体への影響、社会制度への波及効果、他の当事者への影響等、社会システム全体に関わる広範囲なリスクを想定。単なる個別事案を超えて、性別制度の根本的変更に伴う社会的影響の広がりを考慮した判断枠組み。</p>
+                </div>
+
+                <div class="summary-box">
+                    <h4 class="font-semibold text-blue-800 mb-3">
+                        <i class="fas fa-lightbulb text-yellow-500 mr-2"></i>
+                        総評
+                    </h4>
+                    <p class="text-gray-700 leading-relaxed">
+                        本決定は日本の性別変更制度に根本的転換をもたらした。生殖腺要件違憲判断により、身体的制約によらない法的性別変更への道筋を確立。人格権保護を最優先とする憲法価値序列を明確化し、性的少数者の人権保障水準を国際標準に近づけた。外観要件の判断留保により完全解決には至らないが、制度改革の明確な方向性を提示。立法府に対する強いメッセージとして今後の制度設計に決定的影響を与える。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 判例3: 刑事施設・留置事例 -->
+        <section class="case-section">
+            <div class="p-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-blue-300 pb-2">
+                    <i class="fas fa-gavel text-blue-600 mr-3"></i>
+                    刑事施設・留置事例（2006年地方裁判所）
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-gray-700">事案概要</h3>
+                        <div class="bg-gray-50 p-4 rounded-lg mb-4">
+                            <p class="mb-2"><strong>事案：</strong>性同一性障害者の刑事施設・留置場での処遇決定</p>
+                            <p class="mb-2"><strong>争点：</strong>戸籍性別と身体的特徴のいずれを優先するか</p>
+                            <p class="mb-2"><strong>結論：</strong>身体的特徴（特に外性器）が処遇決定の主要要素</p>
+                            <p><strong>理由：</strong>閉鎖環境での安全確保・性的被害防止が最優先</p>
+                        </div>
+                        
+                        <h4 class="font-semibold mb-2 text-gray-700">参考資料：</h4>
+                        <ul class="text-sm space-y-1">
+                            <li>• 東京大学学術機関リポジトリ：<a href="https://repository.dl.itc.u-tokyo.ac.jp/" class="text-blue-600 hover:underline">repository.dl.itc.u-tokyo.ac.jp</a></li>
+                            <li>• 判例分析：刑事法ジャーナル第8号</li>
+                            <li>• 関連事例：名古屋地裁・東京地裁判決</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-gray-700">6軸×3視点評価（0-100点）</h3>
+                        <table class="evaluation-table w-full text-sm">
+                            <thead>
+                                <tr>
+                                    <th class="text-left">評価軸</th>
+                                    <th>当事者権利</th>
+                                    <th>安全管理</th>
+                                    <th>実務実現</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="text-left font-medium">法的性別尊重度：低（2/5）</td>
+                                    <td class="score-cell intensity-low">40</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">身体的特徴依存度：非常に高（5/5）</td>
+                                    <td class="score-cell intensity-low">30</td>
+                                    <td class="score-cell intensity-very-high">95</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">個別評価充実度：低（2/5）</td>
+                                    <td class="score-cell intensity-low">45</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">配慮措置要求度：低（2/5）</td>
+                                    <td class="score-cell intensity-medium">60</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell intensity-medium">75</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">代替措置実現可能性：低（2/5）</td>
+                                    <td class="score-cell intensity-medium">65</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                    <td class="score-cell intensity-low">50</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">リスク認定範囲：非常に広域（5/5）</td>
+                                    <td class="score-cell intensity-low">40</td>
+                                    <td class="score-cell intensity-very-high">95</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="page-break"></div>
+
+                <h3 class="text-xl font-semibold mb-6 text-gray-700">軸別詳細分析</h3>
+                
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">1. 法的性別尊重度：低（2/5）</h4>
+                    <p>戸籍上の性別変更があっても、収容施設では身体的特徴を優先する明確な方針を採用。法的性別は参考程度の扱いに留まり、処遇決定における決定的要因とはならない。閉鎖環境の特殊性を理由として、一般社会での法的効力を制限する例外的取扱いを正当化。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">2. 身体的特徴依存度：非常に高（5/5）</h4>
+                    <p>外性器の状況、筋力差、身長・体格等の身体的特徴が処遇決定の中心的判断要素として機能。性的被害防止、暴力事件抑制の観点から解剖学的要素を最重視。医学的性別判定が法的性別に優越する明確な序列を確立。身体検査結果が最終的決定権を持つ構造。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">3. 個別評価充実度：低（2/5）</h4>
+                    <p>個別事情よりも施設の標準的運用基準を優先し、身体的特徴による画一的分類を採用。当事者の社会生活実態、医師診断、性自認等は二次的考慮要素に留まる。効率的な施設管理と安全確保を理由とした類型的判断を正当化。個別配慮の余地は極めて限定的。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">4. 配慮措置要求度：低（2/5）</h4>
+                    <p>名誉感情への配慮や羞恥心軽減の必要性は認めるが、根本的処遇変更を要する代替措置検討義務は限定的。既存の施設運用枠内での配慮に留まり、構造的改革までは要求しない。安全確保が絶対的優先事項として位置づけられ、配慮義務の範囲を制約。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">5. 代替措置実現可能性：低（2/5）</h4>
+                    <p>既存の収容施設構造、人員配置、監視体制等の物理的制約により、大幅な代替措置実装は困難。個室収容や特別処遇には追加的な人的・物的コストが必要で、現実的実現性に乏しい。安全確保と効率的運営の要請により、柔軟な対応選択肢が限定される構造的問題。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">6. リスク認定範囲：非常に広域（5/5）</h4>
+                    <p>収容者全体の安全、施設秩序全般、職員の管理負担、他の収容者への心理的影響等、施設運営全体に及ぶ包括的リスクを想定。個別の人権配慮よりも集団の安全と秩序維持を優先し、システム全体の安定性を重視する広域的リスク管理思考。</p>
+                </div>
+
+                <div class="summary-box">
+                    <h4 class="font-semibold text-blue-800 mb-3">
+                        <i class="fas fa-lightbulb text-yellow-500 mr-2"></i>
+                        総評
+                    </h4>
+                    <p class="text-gray-700 leading-relaxed">
+                        収容施設の特殊性により、一般社会とは大きく異なる判断基準を採用した事例。身体的特徴への依存度が最高水準で、個別評価や配慮措置は最低限に留まる。安全確保を絶対的価値として位置づけ、人権配慮を二次的考慮事項とする明確な価値序列を示す。現在の人権意識水準から見ると問題があるが、閉鎖環境での現実的制約と安全管理の困難さを示す重要な事例。今後の施設改革と人権配慮の両立が課題。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 判例4: ゴルフ場入会事件 -->
+        <section class="case-section">
+            <div class="p-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-blue-300 pb-2">
+                    <i class="fas fa-gavel text-blue-600 mr-3"></i>
+                    ゴルフ場入会事件（東京高等裁判所・平成27年7月1日）
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-gray-700">事案概要</h3>
+                        <div class="bg-gray-50 p-4 rounded-lg mb-4">
+                            <p class="mb-2"><strong>当事者：</strong>法的性別変更済み女性のゴルフクラブ入会申込</p>
+                            <p class="mb-2"><strong>争点：</strong>「生来の女性でない」ことを理由とした入会拒否の適法性</p>
+                            <p class="mb-2"><strong>結論：</strong>入会拒否は違法（人格権侵害・不法行為）</p>
+                            <p><strong>賠償：</strong>慰謝料110万円の支払い命令</p>
+                        </div>
+                        
+                        <h4 class="font-semibold mb-2 text-gray-700">参考資料：</h4>
+                        <ul class="text-sm space-y-1">
+                            <li>• 裁判所ウェブサイト：<a href="https://www.courts.go.jp/" class="text-blue-600 hover:underline">courts.go.jp</a></li>
+                            <li>• 事件番号：平成26年(ネ)第4549号</li>
+                            <li>• 掲載：判例タイムズ第1425号</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-gray-700">6軸×3視点評価（0-100点）</h3>
+                        <table class="evaluation-table w-full text-sm">
+                            <thead>
+                                <tr>
+                                    <th class="text-left">評価軸</th>
+                                    <th>当事者権利</th>
+                                    <th>安全管理</th>
+                                    <th>実務実現</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="text-left font-medium">法的性別尊重度：高（4/5）</td>
+                                    <td class="score-cell intensity-high">90</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">身体的特徴依存度：低（2/5）</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                    <td class="score-cell intensity-medium">65</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">個別評価充実度：中（3/5）</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell intensity-medium">65</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">配慮措置要求度：中（3/5）</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                    <td class="score-cell intensity-medium">60</td>
+                                    <td class="score-cell intensity-medium">75</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">代替措置実現可能性：非常に高（5/5）</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell intensity-very-high">95</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">リスク認定範囲：狭域（2/5）</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="page-break"></div>
+
+                <h3 class="text-xl font-semibold mb-6 text-gray-700">軸別詳細分析</h3>
+                
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">1. 法的性別尊重度：高（4/5）</h4>
+                    <p>法的性別変更の効力を社会生活全般に及ぼすべきとし、私的団体であってもその効力を尊重すべき義務があると判示。「生来でない女性」という理由での区別を明確に否定し、法的性別の社会的承認を強く要求。ただし、私的自治との調整により絶対的効力までは認めていない。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">2. 身体的特徴依存度：低（2/5）</h4>
+                    <p>出生時の生物学的性別や身体的特徴への言及を意図的に避け、現在の法的地位と社会生活実態を重視。「生来性」による区別を不合理な差別として排除し、過去の身体的状況を現在の取扱いの根拠とすることを否定。レクリエーション施設での身体的考慮の必要性を認めない。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">3. 個別評価充実度：中（3/5）</h4>
+                    <p>当事者の社会生活状況、法的手続きの適法性、実際の施設利用における具体的支障の有無を検討。ただし、他会員への影響や施設運営上の課題については詳細な検証を行わず、抽象的懸念として処理。個別事情の一部検討に留まり、包括的評価までは至っていない。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">4. 配慮措置要求度：中（3/5）</h4>
+                    <p>私的団体の自治と当事者の人格権保護の調整を求めるが、具体的配慮措置の詳細検討は限定的。入会を認めた上での施設利用上の配慮については言及せず、権利確認にとどまる。運営上の工夫や他会員への説明等の積極的配慮措置までは要求していない。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">5. 代替措置実現可能性：非常に高（5/5）</h4>
+                    <p>ゴルフ場という開放的レクリエーション施設では、技術的・財政的制約が極めて少なく、多様な配慮措置の実装が容易。更衣室やロッカーの個別利用、利用時間調整等の代替手段が低コストで実現可能。施設の性質上、柔軟な運用による問題解決が現実的に可能な環境。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">6. リスク認定範囲：狭域（2/5）</div>
+                    <p>想定リスクを特定の会員間の心理的違和感や施設利用上の軽微な調整に限定し、社会的波及や重大な秩序破綻は考慮対象外。レクリエーション活動の性質上、深刻な安全問題や管理上の重大支障は想定されず、限定的な範囲でのリスク管理で対応可能との判断。</p>
+                </div>
+
+                <div class="summary-box">
+                    <h4 class="font-semibold text-blue-800 mb-3">
+                        <i class="fas fa-lightbulb text-yellow-500 mr-2"></i>
+                        総評
+                    </h4>
+                    <p class="text-gray-700 leading-relaxed">
+                        私的団体における法的性別変更者の権利保護を明確化した重要判例。抽象的危惧や偏見に基づく排除を不法行為として認定し、法的性別の社会的効力を私的領域にも拡張。代替措置の高い実現可能性を背景に、合理的配慮提供を前提とした包摂的運営を要求。レクリエーション・サービス分野での差別禁止の先例として意義深い。ただし、より複雑な施設や活動への適用可能性については更なる検討が必要。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 判例5: 英国FDJ判決 -->
+        <section class="case-section">
+            <div class="p-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-blue-300 pb-2">
+                    <i class="fas fa-gavel text-blue-600 mr-3"></i>
+                    英国FDJ判決（2021年 EWHC 1401）
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-gray-700">事案概要</h3>
+                        <div class="bg-gray-50 p-4 rounded-lg mb-4">
+                            <p class="mb-2"><strong>争点：</strong>GRC（性別認定証明書）保持者の女性専用施設配置原則</p>
+                            <p class="mb-2"><strong>結論：</strong>原則として法的性別に従った配置、例外的配置も比例審査で適法</p>
+                            <p class="mb-2"><strong>基準：</strong>個別リスク評価と人権保護の比較衡量</p>
+                            <p><strong>意義：</strong>比例原則による柔軟な解決枠組みの確立</p>
+                        </div>
+                        
+                        <h4 class="font-semibold mb-2 text-gray-700">参考資料：</h4>
+                        <ul class="text-sm space-y-1">
+                            <li>• 英国高等法院判決：<a href="https://www.bailii.org/" class="text-blue-600 hover:underline">bailii.org</a></li>
+                            <li>• 事件番号：[2021] EWHC 1401 (Admin)</li>
+                            <li>• Fair Play For Women資料集</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-gray-700">6軸×3視点評価（0-100点）</h3>
+                        <table class="evaluation-table w-full text-sm">
+                            <thead>
+                                <tr>
+                                    <th class="text-left">評価軸</th>
+                                    <th>当事者権利</th>
+                                    <th>安全管理</th>
+                                    <th>実務実現</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="text-left font-medium">法的性別尊重度：高（4/5）</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell intensity-medium">75</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">身体的特徴依存度：中（3/5）</td>
+                                    <td class="score-cell intensity-medium">60</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">個別評価充実度：非常に高（5/5）</td>
+                                    <td class="score-cell intensity-very-high">90</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                    <td class="score-cell intensity-medium">75</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">配慮措置要求度：高（4/5）</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                    <td class="score-cell intensity-medium">75</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">代替措置実現可能性：高（4/5）</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">リスク認定範囲：中域（3/5）</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                    <td class="score-cell intensity-medium">75</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="page-break"></div>
+
+                <h3 class="text-xl font-semibold mb-6 text-gray-700">軸別詳細分析</h3>
+                
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">1. 法的性別尊重度：高（4/5）</h4>
+                    <p>GRC保持者は原則として法的性別に従った処遇を受ける権利があると明確に認定。Gender Recognition Act 2004の趣旨を重視し、法的性別変更の社会的効力を幅広く認める。ただし、「例外的状況」での異なる取扱いの余地を残し、絶対的効力までは認めない柔軟なアプローチを採用。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">2. 身体的特徴依存度：中（3/5）</h4>
+                    <p>身体的特徴を例外判断の考慮要素として位置づけ、法的性別との調整を図る中間的立場。解剖学的要素や既往歴を完全に無視するのではなく、個別状況での安全配慮や他者への影響評価の一要素として活用。身体的現実と法的地位の実質的調和を目指すバランス型アプローチ。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">3. 個別評価充実度：非常に高（5/5）</h4>
+                    <p>各事案において当事者の個別状況、施設環境、他の利用者への影響、代替措置の可能性等を包括的に評価する詳細な審査枠組みを確立。比例原則の4段階テスト（目的の正当性、手段の適合性、必要性、狭義の比例性）を厳格に適用し、抽象的判断を排除した具体的検証を要求。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">4. 配慮措置要求度：高（4/5）</h4>
+                    <p>例外的配置を行う場合でも、当事者の尊厳保持と権利保護のための積極的配慮措置を要求。代替的な処遇改善、追加的支援提供、差別防止措置等の実装を義務づけ。「より制限的でない手段」の徹底検討を求め、最小限制約原則の厳格な適用を要請。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">5. 代替措置実現可能性：高（4/5）</h4>
+                    <p>英国の刑事司法制度では個別処遇や特別配慮のための制度的基盤が整備されており、多様な代替措置の実装が現実的に可能。個室収容、監視強化、時間調整等の技術的・人的資源が比較的豊富で、柔軟な対応選択肢を確保。制度運用の成熟度が代替措置実現を支援。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">6. リスク認定範囲：中域（3/5）</h4>
+                    <p>施設レベルでの安全管理と当事者の人権保護に関わる中規模なリスクを想定。社会全体への波及は限定的だが、刑事司法制度の信頼性や他の収容者への影響等、一定の広がりを持つリスク評価。個別事案を超えた制度運用への影響を考慮した中域的リスク認定。</p>
+                </div>
+
+                <div class="summary-box">
+                    <h4 class="font-semibold text-blue-800 mb-3">
+                        <i class="fas fa-lightbulb text-yellow-500 mr-2"></i>
+                        総評
+                    </h4>
+                    <p class="text-gray-700 leading-relaxed">
+                        法的性別尊重と実際的配慮の高度な調和を実現した模範的判例。比例原則による厳格審査と個別評価の徹底により、画一的処理を回避しつつ予測可能な判断基準を提供。当事者の人権保護と施設安全の実質的両立を目指す実務的解決策を提示。国際的にも高く評価される人権保護水準を維持しながら、現実的制約への配慮も怠らない成熟したアプローチとして、他国の参考となる重要な先例。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 判例6: 米国Grimm判決 -->
+        <section class="case-section">
+            <div class="p-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-blue-300 pb-2">
+                    <i class="fas fa-gavel text-blue-600 mr-3"></i>
+                    米国Grimm判決（2020年 第4巡回控訴裁判所）
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-gray-700">事案概要</h3>
+                        <div class="bg-gray-50 p-4 rounded-lg mb-4">
+                            <p class="mb-2"><strong>当事者：</strong>トランスジェンダー男子高校生のバスルーム使用権</p>
+                            <p class="mb-2"><strong>争点：</strong>「生物学的性別」による施設利用制限の憲法適合性</p>
+                            <p class="mb-2"><strong>結論：</strong>一律制限は差別的で違憲、性自認に基づく利用権を確認</p>
+                            <p><strong>根拠：</strong>修正第14条平等保護条項違反</p>
+                        </div>
+                        
+                        <h4 class="font-semibold mb-2 text-gray-700">参考資料：</h4>
+                        <ul class="text-sm space-y-1">
+                            <li>• 米国第4巡回控訴裁：<a href="https://www.ca4.uscourts.gov/" class="text-blue-600 hover:underline">ca4.uscourts.gov</a></li>
+                            <li>• 事件番号：Grimm v. Gloucester County School Board</li>
+                            <li>• Federal Reporter 972 F.3d 586 (4th Cir. 2020)</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-gray-700">6軸×3視点評価（0-100点）</h3>
+                        <table class="evaluation-table w-full text-sm">
+                            <thead>
+                                <tr>
+                                    <th class="text-left">評価軸</th>
+                                    <th>当事者権利</th>
+                                    <th>安全管理</th>
+                                    <th>実務実現</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="text-left font-medium">法的性別尊重度：非常に高（5/5）</td>
+                                    <td class="score-cell intensity-very-high">95</td>
+                                    <td class="score-cell intensity-medium">65</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">身体的特徴依存度：非常に低（1/5）</td>
+                                    <td class="score-cell intensity-very-high">90</td>
+                                    <td class="score-cell intensity-low">50</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">個別評価充実度：高（4/5）</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                    <td class="score-cell intensity-medium">75</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">配慮措置要求度：中（3/5）</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell intensity-medium">60</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">代替措置実現可能性：高（4/5）</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">リスク認定範囲：狭域（2/5）</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                    <td class="score-cell intensity-medium">60</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="page-break"></div>
+
+                <h3 class="text-xl font-semibold mb-6 text-gray-700">軸別詳細分析</h3>
+                
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">1. 法的性別尊重度：非常に高（5/5）</h4>
+                    <p>性自認に基づく性別認定を憲法上保護される基本的権利として位置づけ、医療的・法的に認定された性別アイデンティティを絶対的に尊重。「生物学的性別」概念による制限を明確に違憲として排除し、性自認の法的効力を最大限に保障。教育分野における性別認定の完全な社会的承認を要求。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">2. 身体的特徴依存度：非常に低（1/5）</h4>
+                    <p>出生時の生物学的特徴や解剖学的要素を判断根拠として明示的に否定し、身体的現実よりも性自認と社会的性別を優先。「生物学的性別による区分」を差別的カテゴリーとして憲法的保護から排除。身体的特徴への依拠を時代遅れの偏見として切り捨てる革新的アプローチ。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">3. 個別評価充実度：高（4/5）</h4>
+                    <p>当事者の医療記録、学校生活での実態、専門家の意見書、実際の学校環境等を詳細に検討し、抽象的危惧ではなく具体的事実に基づく判断を徹底。数年間の学校生活における実際の状況変化や他の生徒への影響を実証的に分析。ただし、反対意見の詳細検証は限定的。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">4. 配慮措置要求度：中（3/5）</h4>
+                    <p>当事者の権利実現を最優先としつつ、他の生徒への配慮については基本的人権教育や理解促進による解決を期待。構造的な代替措置よりも、教育を通じた意識変革による根本的解決を志向。具体的配慮措置の詳細設計については学校側の裁量に委ねる部分が存在。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">5. 代替措置実現可能性：高（4/5）</h4>
+                    <p>学校環境では個別配慮や施設改善の技術的・財政的実現可能性が高く、多様なアプローチが可能。教育的配慮、施設利用ルール調整、理解促進プログラム等の選択肢が豊富。公教育制度の柔軟性と適応能力を前提とした現実的解決策の実装が期待可能。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">6. リスク認定範囲：狭域（2/5）</h4>
+                    <p>想定リスクを特定の学校環境内での限定的な調整問題に収束させ、社会制度全体への波及や深刻な秩序破綻は考慮対象外。教育現場での適応的対応により解決可能な範囲の課題として位置づけ。青少年の教育環境という特殊性を考慮した限定的リスク認定。</p>
+                </div>
+
+                <div class="summary-box">
+                    <h4 class="font-semibold text-blue-800 mb-3">
+                        <i class="fas fa-lightbulb text-yellow-500 mr-2"></i>
+                        総評
+                    </h4>
+                    <p class="text-gray-700 leading-relaxed">
+                        性自認に基づく権利保護を憲法的価値として確立した革新的判例。「生物学的性別」概念への依拠を違憲として明確に排除し、性別アイデンティティの法的・社会的承認を徹底。教育分野での包摂的環境整備を義務づけ、次世代の人権意識形成に大きな影響を与える。ただし、他の価値（宗教的信念、親の教育権等）との調整については今後の課題。米国の人権保護水準の高さを示すと同時に、社会的対立の激化も招いた両義的意義を持つ。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 判例7: ECHR Semenya判決 -->
+        <section class="case-section">
+            <div class="p-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-blue-300 pb-2">
+                    <i class="fas fa-gavel text-blue-600 mr-3"></i>
+                    ECHR Semenya判決（欧州人権裁判所大法廷・2023年）
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-gray-700">事案概要</h3>
+                        <div class="bg-gray-50 p-4 rounded-lg mb-4">
+                            <p class="mb-2"><strong>当事者：</strong>DSD（性分化疾患）を持つ女性アスリート</p>
+                            <p class="mb-2"><strong>争点：</strong>競技参加のためのテストステロン抑制要件の適法性</p>
+                            <p class="mb-2"><strong>結論：</strong>人権審査は適用されるが、スポーツ固有事情を考慮した制限的審査</p>
+                            <p><strong>意義：</strong>スポーツ競技と人権保護の複雑な調整問題</p>
+                        </div>
+                        
+                        <h4 class="font-semibold mb-2 text-gray-700">参考資料：</h4>
+                        <ul class="text-sm space-y-1">
+                            <li>• HUDOC データベース：<a href="https://hudoc.echr.coe.int/" class="text-blue-600 hover:underline">hudoc.echr.coe.int</a></li>
+                            <li>• 申請番号：Application no. 10934/21</li>
+                            <li>• 欧州人権裁判所大法廷判決</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-gray-700">6軸×3視点評価（0-100点）</h3>
+                        <table class="evaluation-table w-full text-sm">
+                            <thead>
+                                <tr>
+                                    <th class="text-left">評価軸</th>
+                                    <th>当事者権利</th>
+                                    <th>安全管理</th>
+                                    <th>実務実現</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="text-left font-medium">法的性別尊重度：中（3/5）</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                    <td class="score-cell intensity-medium">75</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">身体的特徴依存度：高（4/5）</td>
+                                    <td class="score-cell intensity-low">45</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">個別評価充実度：高（4/5）</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell intensity-high">85</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">配慮措置要求度：中（3/5）</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                    <td class="score-cell intensity-medium">75</td>
+                                    <td class="score-cell intensity-medium">65</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">代替措置実現可能性：中（3/5）</td>
+                                    <td class="score-cell intensity-medium">65</td>
+                                    <td class="score-cell intensity-medium">70</td>
+                                    <td class="score-cell intensity-medium">60</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-left font-medium">リスク認定範囲：広域（4/5）</td>
+                                    <td class="score-cell intensity-medium">60</td>
+                                    <td class="score-cell intensity-high">80</td>
+                                    <td class="score-cell intensity-medium">75</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="page-break"></div>
+
+                <h3 class="text-xl font-semibold mb-6 text-gray-700">軸別詳細分析</h3>
+                
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">1. 法的性別尊重度：中（3/5）</h4>
+                    <p>法的女性としての地位は尊重するが、スポーツ競技の特殊性により、法的性別のみに基づく絶対的権利主張は制限される。女性カテゴリーでの競技参加権を認めつつも、公正競争確保のための追加要件設定を許容する中間的立場。法的地位と競技参加権の部分的分離を容認。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">2. 身体的特徴依存度：高（4/5）</h4>
+                    <p>テストステロン値という生理学的指標を競技参加の中心的判断要素として位置づけ、ホルモンレベルによる客観的区分を重視。DSD由来の生物学的優位性を競技公正性に関わる重要要因として評価。身体的・生理学的特徴が法的・社会的性別に優越する領域としてスポーツを特別視。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">3. 個別評価充実度：高（4/5）</h4>
+                    <p>DSDの医学的複雑性、個々のアスリートへの影響、競技種目の特性、代替的制度設計の可能性等を詳細に検討。当事者の身体的・精神的負担と競技公正性確保の要請を具体的に比較衡量。ただし、スポーツ界の自律性尊重により、技術的詳細への司法介入は制限的。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">4. 配慮措置要求度：中（3/5）</h4>
+                    <p>医療的介入の身体的・精神的負担軽減や、代替競技機会の提供等の配慮措置検討を求めるが、競技公正性という制約要因により配慮範囲は限定的。スポーツ団体の専門的判断を尊重し、過度な介入は避ける姿勢。人権保護と競技運営の実際的調整に重点。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">5. 代替措置実現可能性：中（3/5）</h4>
+                    <p>国際競技レベルでの制度変更には多数の利害関係者の合意が必要で、実現には時間とコストを要する。競技種目の多様性、地域的差異、技術的複雑性等により、一律的解決策の実装は困難。段階的改善や部分的配慮措置による漸進的対応が現実的。</p>
+                </div>
+
+                <div class="axis-detail">
+                    <h4 class="font-semibold text-blue-700 mb-2">6. リスク認定範囲：広域（4/5）</h4>
+                    <p>国際スポーツ制度全体、女性スポーツの存続、公正競争原則の信頼性、他のアスリートへの影響等、スポーツ界全体に及ぶ広範囲な影響を想定。単一事案を超えて、性別カテゴリー制度の根本に関わる制度設計レベルでのリスク評価。国際的スポーツガバナンスへの波及効果を重視。</p>
+                </div>
+
+                <div class="summary-box">
+                    <h4 class="font-semibold text-blue-800 mb-3">
+                        <i class="fas fa-lightbulb text-yellow-500 mr-2"></i>
+                        総評
+                    </h4>
+                    <p class="text-gray-700 leading-relaxed">
+                        スポーツ競技における性別カテゴリーの複雑さを浮き彫りにした重要判例。人権保護と競技公正性の間で微妙なバランスを追求し、絶対的基準ではなく文脈依存的判断の必要性を示した。DSDという医学的複雑性を抱える事案により、単純な二分法的解決の限界を明確化。国際スポーツ界に対して継続的な制度改善を促しつつ、司法的介入の限界も示す。科学的知見の進歩と社会的価値観の変化を踏まえた動的な制度運営の重要性を提起。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 総合分析セクション -->
+        <section class="case-section">
+            <div class="p-8">
+                <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center border-b-4 border-blue-400 pb-4">
+                    <i class="fas fa-chart-bar text-blue-600 mr-4"></i>
+                    総合分析・今後の展望
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div class="bg-blue-50 p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold text-blue-800 mb-4">判例動向の分析</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• <strong>個別評価の標準化：</strong>抽象的危惧から具体的リスク評価への転換</li>
+                            <li>• <strong>比例原則の浸透：</strong>国際標準としての4段階審査の確立</li>
+                            <li>• <strong>分野別基準：</strong>収容・スポーツ・職場・レクリエーションでの差異</li>
+                            <li>• <strong>代替措置重視：</strong>技術進歩による配慮可能性の拡大</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-green-50 p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold text-green-800 mb-4">実務への示唆</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• <strong>制度設計指針：</strong>画一的基準から柔軟な個別対応へ</li>
+                            <li>• <strong>配慮義務の具体化：</strong>「より制限的でない手段」の徹底検討</li>
+                            <li>• <strong>エビデンス重視：</strong>実証的データに基づく政策決定</li>
+                            <li>• <strong>継続的見直し：</strong>社会情勢変化に対応した動的運用</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="summary-box">
+                    <h4 class="font-semibold text-blue-800 mb-3 text-xl">
+                        <i class="fas fa-road text-green-600 mr-2"></i>
+                        今後の重要課題
+                    </h4>
+                    <div class="text-gray-700 leading-relaxed space-y-4">
+                        <p><strong>1. 制度的整備：</strong>特例法外観要件の司法判断により、日本の法的性別変更制度の完成形が決定される。職場配慮義務の詳細ガイドライン策定も急務。</p>
+                        
+                        <p><strong>2. 社会的合意形成：</strong>当事者団体・女性団体・施設管理者・専門家による建設的対話の促進。エビデンスに基づく冷静な議論環境の整備が必要。</p>
+                        
+                        <p><strong>3. 国際的調和：</strong>人権保護水準の国際標準との整合性確保。東アジア地域での法制度比較研究と相互学習の推進。</p>
+                        
+                        <p><strong>4. 技術革新の活用：</strong>AI・IoT等の技術進歩により、従来困難だった代替措置の実現可能性が拡大。プライバシー保護技術の発展も配慮措置設計に新たな選択肢を提供。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- フッター -->
+        <footer class="bg-gray-800 text-white py-8 mt-12">
+            <div class="container mx-auto px-6 text-center">
+                <p class="text-lg mb-2">法的性別変更者×身体的特徴：判例・実務ダッシュボード</p>
+                <p class="text-sm text-gray-400">建設的議論促進のための価値中立的分析資料</p>
+                <p class="text-sm text-gray-400 mt-4">
+                    本資料は事実と判例に基づく客観的分析を目的とし、特定の価値観や政治的立場を推奨するものではありません。
+                </p>
+            </div>
+        </footer>
+
+    </main>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"rayId":"971df6e089b2d3d5","serverTiming":{"name":{"cfExtPri":true,"cfEdge":true,"cfOrigin":true,"cfL4":true,"cfSpeedBrain":true,"cfCacheStatus":true}},"version":"2025.8.0","token":"4edd5f8ec12a48cfa682ab8261b80a79"}' crossorigin="anonymous"></script>
+</body>
+</html>
+    <script id="html_badge_script1">
+        window.__genspark_remove_badge_link = "https://www.genspark.ai/api/html_badge/" +
+            "remove_badge?token=To%2FBnjzloZ3UfQdcSaYfDnYas6r%2BHPiHUAcw%2FZrx5fk3lo6V6O0t3UHhCW6WH7yG1aADhocD4HQ6n7OLX5crE8nJErTOfcM3oxarxQsrf92pCe2SiCnYaTbByTwf0yS2fYin8%2FI%2F7XR0Z0kkKD6vCkJlTRm3ah9RrUeqL2eYArOwpfPY7Y2VfYJPVhKiTbgTVxNsn0j1082XDpcf3EMxJ3qq%2BWcMquUbxByK7vswQB5uAR3M0Jf5w92mAamTmKA3hWsEInvgIW%2FfKmae8sWvlZ22CK4E6qckolzfL7xgRzUW3VgiKqAhtp27viGRBqusFr5gipG71XyRxksP7%2FBEtEbg4e%2BiKprk%2F6luNR5hVnu2F9N4qZZn%2BnS00qE3PhpVk6KlNPoc98D3D%2FJoXbGvm7lXLIQS5O%2F0Q0hAx5IxyY6naLFzFWQP78Z%2B0bYJbKU0AqRM7spusHPZPG5YUQ1Om0V3M5QsB%2FyxHfxzk%2Fu8knySKkiFP8jhT8W8yeXkTthTv%2F7NdvDkkeT6%2BZRVkT%2FSMDvcpncTc%2FfKs4l1GZCFSK1DGYMmQJw7S9DbUc3YyDAC";
+        window.__genspark_locale = "ja-JP";
+        window.__genspark_token = "To/BnjzloZ3UfQdcSaYfDnYas6r+HPiHUAcw/Zrx5fk3lo6V6O0t3UHhCW6WH7yG1aADhocD4HQ6n7OLX5crE8nJErTOfcM3oxarxQsrf92pCe2SiCnYaTbByTwf0yS2fYin8/I/7XR0Z0kkKD6vCkJlTRm3ah9RrUeqL2eYArOwpfPY7Y2VfYJPVhKiTbgTVxNsn0j1082XDpcf3EMxJ3qq+WcMquUbxByK7vswQB5uAR3M0Jf5w92mAamTmKA3hWsEInvgIW/fKmae8sWvlZ22CK4E6qckolzfL7xgRzUW3VgiKqAhtp27viGRBqusFr5gipG71XyRxksP7/BEtEbg4e+iKprk/6luNR5hVnu2F9N4qZZn+nS00qE3PhpVk6KlNPoc98D3D/JoXbGvm7lXLIQS5O/0Q0hAx5IxyY6naLFzFWQP78Z+0bYJbKU0AqRM7spusHPZPG5YUQ1Om0V3M5QsB/yxHfxzk/u8knySKkiFP8jhT8W8yeXkTthTv/7NdvDkkeT6+ZRVkT/SMDvcpncTc/fKs4l1GZCFSK1DGYMmQJw7S9DbUc3YyDAC";
+    </script>
+    
+    <script id="html_notice_dialog_script" src="https://www.genspark.ai/notice_dialog.js"></script>
+    
